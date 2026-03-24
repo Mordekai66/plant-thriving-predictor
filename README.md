@@ -40,7 +40,7 @@ File: `plants_dataset_euhm_itai_07.csv`
 ## Setup
 
 ```bash
-pip install pandas scikit-learn matplotlib seaborn gradio
+pip install -r requirements.txt
 ```
 
 Place `plants_dataset_euhm_itai_07.csv` in the same directory as the notebook, then run all cells.
@@ -60,6 +60,8 @@ After running the final cell, a local web UI launches. Select soil type and plan
 ├── plant thriving predictor.ipynb
 ├── plants_dataset_euhm_itai_07.csv
 ├── LICENSE
+├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
